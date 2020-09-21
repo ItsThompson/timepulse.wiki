@@ -8,8 +8,14 @@
 - **usersid**: Foreign key of id in users table.
 - **name**: Name of timetable.
 - **visibility**: Public timetable / private timetable.
-- **alertday**: Notification will send on this day.
-- **alerttime**: Notification will send on this time.
+- **alertday**: We have removed this because we can just store the time and date in alerttime.
+- **alerttime**: Notification will send on this time and date. (timestamptz)
 
 ## Items
-- TODO
+- **daysofweek**: days of the week.
+- **startdate**: Removed (stored in starttime)
+- **enddate**: Removed (stored in endtime)
+- **starttime**: Start time and date (timestamptz)
+- **endtime**: End time and date (timestamptz)
+- **title**: Title of event
+- **Description**: Description of event
